@@ -1,0 +1,15 @@
+# Runtime logs and local state
+*.log
+*.tmp
+*.swp
+*~
+
+# Local backups
+*.bak
+.dotfiles-backup/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,77 @@
+* {
+  bg:       #1e2326ee;
+  bg2:      #2d353bee;
+  fg:       #d3c6aa;
+  muted:    #859289;
+  green:    #a7c080;
+  green2:   #a7c080;
+  dark:     #1e2326;
+  aqua:     #83c092;
+  red:      #e67e80;
+  yellow:   #dbbc7f;
+
+  background-color: transparent;
+  text-color: @fg;
+  font: "JetBrainsMono Nerd Font 11";
+}
+
+window {
+  width: 42%;
+  border: 2px;
+  border-color: @green;
+  border-radius: 0;
+  background-color: @bg;
+  padding: 18px;
+}
+
+mainbox { spacing: 12px; }
+
+inputbar {
+  background-color: @bg2;
+  border-radius: 0;
+  padding: 10px 12px;
+  spacing: 10px;
+}
+
+prompt { text-color: @green; }
+entry { placeholder: "Search..."; placeholder-color: @muted; }
+
+listview {
+  lines: 10;
+  columns: 1;
+  fixed-height: false;
+  spacing: 5px;
+}
+
+element {
+  padding: 9px 12px;
+  border-radius: 0;
+  spacing: 10px;
+}
+
+element normal.normal,
+element alternate.normal {
+  background-color: transparent;
+  text-color: @fg;
+}
+
+element selected.normal,
+element selected.active,
+element selected.urgent {
+  background-color: @green2;
+  text-color: @dark;
+}
+
+element selected.normal element-text,
+element selected.active element-text,
+element selected.urgent element-text,
+element selected.normal element-icon,
+element selected.active element-icon,
+element selected.urgent element-icon {
+  text-color: @dark;
+}
+
+element-icon { size: 1.2em; }
+element-text { vertical-align: 0.5; text-color: inherit; }
+
+message, textbox { text-color: @yellow; }

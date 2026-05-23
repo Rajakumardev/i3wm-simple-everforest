@@ -1,0 +1,23 @@
+[general]
+import = ["~/.config/alacritty/everforest-dark.toml"]
+[window]
+decorations = "None"
+opacity = 0.96                 # 0.0 (transparent) .. 1.0 (opaque)
+blur = true                     # request compositor blur (only if compositor supports it)
+padding = { x = 10, y = 8 }     # pixels, DPI-scaled; applied on both sides
+dynamic_padding = true          # spreads padding if window size isn't a multiple of cell size
+
+[font]
+size = 7.0
+normal = { family = "JetBrainsMono Nerd Font", style = "Regular" }
+bold = { family = "JetBrainsMono Nerd Font", style = "Bold" }
+italic = { family = "JetBrainsMono Nerd Font", style = "Italic" }
+bold_italic = { family = "JetBrainsMono Nerd Font", style = "Bold Italic" }
+[colors]
+# If you want per-cell backgrounds to respect opacity:
+transparent_background_colors = true
+
+[[keyboard.bindings]]
+key = "Return"
+mods = "Shift"
+chars = "\bx1b\r"
